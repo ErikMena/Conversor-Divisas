@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Divisas</title>
+</head>
+
+<body>
+    <header>
+        <h1>Conversor de Divisas</h1>
+        <p>Convierte Pesos Mexicanos a otras monedas</p>
+    </header>
+    <main>
+        <section class="formulario">
+        <form id="formaConversor">
+            <label for="cantidad"><strong>Cantidad en Pesos Mexicanos:</strong></label>
+            <input type="number" id="cantidad" placeholder="Cantidad a convertir">
+
+            <label for="aMoneda"><strong>Moneda a Convertir:</strong></label>
+            <select id="moneda">
+                <option value="USD">Dólar (USD)</option>
+                <option value="EUR">Euro (EUR)</option>
+                <option value="GBP">Libra Esterlina (GBP)</option>
+                <option value="JPY">Yen Japonés (JPY)</option>
+            </select>
+            <input type="submit" id="btnConvertir" value="Convertir">
+        </form>
+        </section>
+
+        <section class="resultado">
+            <p id="resumen"></p>
+        </section>
+    </main>
+        <footer>
+            <p>&copy; 2025 Desarrollado por MEIK</p>
+        </footer>
+
+        <script src="js/miJS.js"></script>
+</body>
+</html>
